@@ -1,0 +1,6 @@
+dish = input("What dish? ")
+price = input("Price per plate? ")
+quantity = input("How many plates? ")
+#print( type(price), type(quantity))
+total = float(price) * int(quantity)
+print("Total for", dish, "is Rs.", total)
