@@ -33,3 +33,31 @@
 ### Mistake I won't repeat
 - naming the variables not clearly
 - converting data type o another line
+
+## Day 3: Git and GitHub
+
+### The photo story
+- My folder = __my room__
+- git add . = __deciding what's to put in frame__ "add everything in photo"
+- git commit -m "click the photo." 
+- git push = backup your photos to github
+- GitHub = _Google photos___
+- git status = __looking at the room and thinking what changed since last photo.__
+
+### Colours in git status
+- Red means changed but not in frame yet
+- Green means in the frame, ready to click
+- After commit,the file disappears from git status, because nothing has changed since the last photo
+
+### Daily routine
+1. _frame it (add .)___
+2. ___click it (commit)_
+3. __back it up (push)__
+
+### What I did today
+- Moved my folder out of OneDrive because ____
+- Installed Git and pushed my code to github.com/roshnitikar/ai_ml_journey
+
+### Mistakes I won't repeat
+- I won't rush trhough topic again.____
+- Won't assume things have been saved without checking.____
